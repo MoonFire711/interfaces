@@ -1,3 +1,92 @@
+    MoonFire711
+    interfaces
+
+Repository navigation
+
+    Code
+    Pull requests
+    Actions
+    Projects
+    Wiki
+    Security and quality
+    Insights
+    Settings
+
+Files
+tT
+
+    .github
+    interfaces
+        .gitkeep
+        trp-scannerpro.json
+        trunk-city-2000.json
+        trunk-classic.json
+        trunk-rain.json
+        trunk-tris.json
+        trunkamp.json
+    tests
+    tools
+    .gitignore
+    LICENSE
+    README.md
+    add-release
+    check
+    index.json
+
+    interfaces/interfaces
+
+/
+in
+trp-scannerpro-0.7.6
+
+    Edit
+    Preview
+
+Indent mode
+Indent size
+Line wrap mode
+Editing trp-scannerpro.json file contents
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
 {
   "id": "trp-scannerpro",
   "name": "TRP ScannerPro",
@@ -38,3 +127,5 @@
     }
   ]
 }
+
+Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
