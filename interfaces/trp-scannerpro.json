@@ -10,10 +10,10 @@
   "api": 1,
   "access": "listen",
   "tag": "v0.7.7",
-  "commit": "8a9f4ae2a0b15ee5ad559fd90406e6e3fec92672",
+  "commit": "73d90fd572cae3ba5147217b62d7fe87c1237693",
   "asset": {
     "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v0.7.7/trp-scannerpro-0.7.7.zip",
-    "sha256": "d2cf74271e043fc6a7af6cb23f5e85d69a4a36c877dd388c39bf134d25f0b708"
+    "sha256": "ac5946a57c399ff34d9406fbcff9b66dc0d79bb532748842e8448953a817ee70"
   },
   "screenshots": [
     {
@@ -32,9 +32,9 @@
       "caption": "Search below the display, with its FILTER and COLUMNS keys"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v0.7.7/trp-scannerpro-0.7.7-classic-keys.png",
-      "sha256": "34caf22c84518aa85287a7c8729571cb3ec301a2562e5bdd225c7eb8f813fce5",
-      "caption": "Classic oval key style"
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v0.7.7/trp-scannerpro-0.7.7-backlight-off-keys.png",
+      "sha256": "770630827a3a4baf1b5da8960b8d8d7ed050e8f98d16ef2eb30728a7dd5a2408",
+      "caption": "Backlight off key style: the same keys with no color"
     }
   ]
 }
