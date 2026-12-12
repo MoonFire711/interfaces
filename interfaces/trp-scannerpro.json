@@ -10,10 +10,10 @@
   "api": 1,
   "access": "listen",
   "tag": "v0.7.7",
-  "commit": "27d28af67ddcb8a09204c835e888c882e2701c5f",
+  "commit": "ac0a8788173617b9bfb7ec72ebd9c02e1b456ad5",
   "asset": {
     "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v0.7.7/trp-scannerpro-0.7.7.zip",
-    "sha256": "84817e196128dfc4db8f2f7fdb09f56f1a4fc105c5e07210fb97cc5838446b6f"
+    "sha256": "7f13abcaecd46dd49ba35f55f8330c3b0e048b7ad1601dddb267cd292c7f9145"
   },
   "screenshots": [
     {
