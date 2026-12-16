@@ -1,50 +1,50 @@
 {
   "id": "trp-scannerpro",
   "name": "TRP ScannerPro",
-  "description": "A handheld-scanner style player for phones, with a side-by-side layout on computers: live feed, queue, hold, avoid, replay, talkgroup selection with scan lists and alert tones, and search.",
+  "description": "A handheld-scanner style player for phones, with a side-by-side layout on computers: live feed, queue, hold, avoid, replay, talkgroup selection with scan lists, alert tones and your own talkgroup names, and search by talkgroup (patched calls included), radio name and more.",
   "repository": "https://github.com/MoonFire711/TRP-ScannerPro",
   "homepage": "https://github.com/MoonFire711/TRP-ScannerPro",
   "license": "MIT",
   "tier": "community",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "api": 1,
   "access": "listen",
-  "tag": "v1.1.0",
-  "commit": "bec6380028e070236018fc9eeaf9a59e2a055eeb",
+  "tag": "v1.2.0",
+  "commit": "ed160ed93aa39fd0330b86696e9428a6c9f7ccb3",
   "asset": {
-    "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.1.0/trp-scannerpro-1.1.0.zip",
-    "sha256": "f6b70c858aa9d57cd9d7202fcc26a04ae8855b465320f710182d3826b0af95b5"
+    "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.2.0/trp-scannerpro-1.2.0.zip",
+    "sha256": "dfda8b2572179fd9ee2b3906d7253842565b2321dd6649fd13496b3d905b8658"
   },
   "screenshots": [
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.1.0/trp-scannerpro-1.1.0-main.png",
-      "sha256": "85251a9d12626fe4cb22c15ce8563014ace498df14b597e65732ffb8de9c0035",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.2.0/trp-scannerpro-1.2.0-main.png",
+      "sha256": "b86b840539923fbe64878f76147bb381612ba43c343a1ed063581f5c9ccde14d",
       "caption": "Main screen with the Backlight off keys (the default), playing a queued call"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.1.0/trp-scannerpro-1.1.0-select.png",
-      "sha256": "f59cbd01ff27ef79ede6690ad6e90e5a7ab550c7ddd774678eb9ed09923f3866",
-      "caption": "Select Talkgroups with a scan list loaded and an alert tone on Metro Fire Dispatch"
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.2.0/trp-scannerpro-1.2.0-select.png",
+      "sha256": "54bb8c9b8cd609cec8c22d70cb416b4e80d9ad27f108657d59305074a216eb1a",
+      "caption": "Select Talkgroups with a scan list loaded, an alert tone on Metro Fire Dispatch and a talkgroup renamed"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.1.0/trp-scannerpro-1.1.0-night-mode.png",
-      "sha256": "92808a7886dadbdce194a50d9f6d8547b328afc5611493052ca309e235db37da",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.2.0/trp-scannerpro-1.2.0-night-mode.png",
+      "sha256": "c5db35bf42edba244bbe53a228d27442c21b0d78c9d6a71a17a18599f31497a2",
       "caption": "Night mode: the red-amber backlight (hold HOLD TG)"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.1.0/trp-scannerpro-1.1.0-glowing-keys.png",
-      "sha256": "4cfd2a5d3bced576fee18963e42ac638d438a274a82c7273b3b4e462fcfc8e66",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.2.0/trp-scannerpro-1.2.0-glowing-keys.png",
+      "sha256": "ff5a0e37e7cedf8d2566fbf65c54ab07bb138856cdf9e808fc4d6cb3ac4c2d67",
       "caption": "Glowing orange keys, one of seven key colors"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.1.0/trp-scannerpro-1.1.0-unit-name.png",
-      "sha256": "a87507a44c554e12224fd9cd4b5c2959e3215be73a045d24aa8ae1c211e0946c",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.2.0/trp-scannerpro-1.2.0-unit-name.png",
+      "sha256": "14d3c140988088869d9496b8d8122221b34822b8094462b86cef727d78223c30",
       "caption": "Hold the display to name the radio talking and give it an alert tone"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.1.0/trp-scannerpro-1.1.0-desktop.png",
-      "sha256": "ff519774c8d2a96078355770a243ebb16333263f456d6c32bd8170495566d0f1",
-      "caption": "On a computer: the scanner on the left, Search on the right"
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.2.0/trp-scannerpro-1.2.0-desktop.png",
+      "sha256": "305dbb96cf0b85aea3c70e4a2c64bf2287200e0cbd32c3cceb787e7a098d79af",
+      "caption": "On a computer: the scanner on the left, Search on the right finding a talkgroup's patched calls"
     }
   ]
 }
