@@ -38,6 +38,10 @@
           "url": "https://github.com/aaknitt/trunk-liveconsole/releases/download/v0.1.0/liveconsole-0.1.0-phone.png",
           "sha256": "1d55f95e997ed84025a9d5f72306548e925810ec20df088b30ec147d830bdd23",
           "caption": "At phone width"
+        }
+      ]
+    },
+    {
       "id": "talkgroup-editor",
       "name": "Talkgroup and Unit Editor",
       "description": "Edit talkgroups and radio names in the browser: inline edits, CSV import with a diff, and a queue of talkgroups heard that are not in your file.",
