@@ -2,6 +2,40 @@
   "format": 1,
   "interfaces": [
     {
+      "id": "talkgroup-editor",
+      "name": "Talkgroup and Unit Editor",
+      "description": "Edit talkgroups and radio names in the browser: inline edits, CSV import with a diff, and a queue of talkgroups heard that are not in your file.",
+      "repository": "https://github.com/cofire719/trp-interface-talkgroup-editor",
+      "license": "MIT",
+      "tier": "community",
+      "version": "0.1.0",
+      "api": 1,
+      "access": "control",
+      "tag": "v0.1.0",
+      "commit": "78bcff328d77e3022f9bb3075b4a3493c9aab86b",
+      "asset": {
+        "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.1.0/talkgroup-editor-0.1.0.zip",
+        "sha256": "1d232bd6434708f505acb6431f8fe8311eacc53bfdbb01c7d2dcadd619f445bd"
+      },
+      "screenshots": [
+        {
+          "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.1.0/talkgroup-editor-0.1.0-talkgroups.png",
+          "sha256": "544929b33e12280795eb9fdc4859bcc4c2c7a2d31571532ebe47e104c5180f5a",
+          "caption": "Filter and browse a system's talkgroups"
+        },
+        {
+          "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.1.0/talkgroup-editor-0.1.0-editing.png",
+          "sha256": "bb6b0e43e14f31390fc88e8eef2b65324da9efcaf39448c3ee4787318642cf1c",
+          "caption": "Edit cells inline; changes stay staged until you press Apply"
+        },
+        {
+          "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.1.0/talkgroup-editor-0.1.0-import.png",
+          "sha256": "ffe64dda063540dcfdb740093c5af9ee223b3a958de0506e7039e5f5cec1784f",
+          "caption": "Preview a CSV import before anything is changed"
+        }
+      ]
+    },
+    {
       "id": "trp-scannerpro",
       "name": "TRP ScannerPro",
       "description": "A handheld-scanner style player for phones, with a side-by-side layout on computers: live feed, queue, hold, avoid, replay, talkgroup selection with scan lists, alert tones and your own talkgroup names, and search by talkgroup (patched calls included), radio name and more.",
@@ -13,10 +47,10 @@
       "api": 1,
       "access": "listen",
       "tag": "v1.2.1",
-      "commit": "65f54c6acbd4a304ca41d7d905699342daea6919",
+      "commit": "55d84530d6663f3e0278002774ef4a2ecaaf638a",
       "asset": {
         "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.2.1/trp-scannerpro-1.2.1.zip",
-        "sha256": "9142d3966129074caf68d8c2f4cec3c7652b9a68a4ae01b8c69b3d0085b466cc"
+        "sha256": "99ec98822bfb75852dba47370d58e051b56997056ab8185fa27b0d9439c72e98"
       },
       "screenshots": [
         {
