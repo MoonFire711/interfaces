@@ -1,49 +1,49 @@
 {
   "id": "trp-scannerpro",
   "name": "TRP ScannerPro",
-  "description": "Listen to live and recorded calls on a phone or computer. Build scan lists, search by talkgroup or radio, check recording quality and recognize calls by signal names, custom backlights, flags and alert tones.",
+  "description": "Listen to live and recorded calls on a phone or computer. Switch scan lists, search and bookmark recordings, check talkgroup activity and recognize calls by signals, custom backlights, flags and alert tones.",
   "repository": "https://github.com/MoonFire711/TRP-ScannerPro",
   "homepage": "https://github.com/MoonFire711/TRP-ScannerPro",
   "license": "MIT",
   "tier": "community",
-  "version": "1.4.1",
+  "version": "1.5.4",
   "api": 1,
   "access": "listen",
-  "tag": "v1.4.1",
-  "commit": "9bc8ef1c2f9e748b973453ed01e97ff35b5d7954",
+  "tag": "v1.5.4",
+  "commit": "0182ee0c402be3de9d40f75da328760bc05719c4",
   "asset": {
-    "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.4.1/trp-scannerpro-1.4.1.zip",
-    "sha256": "03bf3b1f16a9a644c6a330306934418c99e9caeaf3b00a8f389775a298812e97"
+    "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.5.4/trp-scannerpro-1.5.4.zip",
+    "sha256": "90c81e9ae2df7a7c5ad461893f66638a941f6dea3f66f6ea4923ca1a7d7426bf"
   },
   "screenshots": [
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.4.1/trp-scannerpro-1.4.1-main.png",
-      "sha256": "4d4d83eb989da0692c72cbf0963143515e8c8f07819a2c0cd972c8d45d3c66c1",
-      "caption": "Station 7 with a matching green backlight and History highlight"
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.5.4/trp-scannerpro-1.5.4-main.png",
+      "sha256": "6997410946cf170b3741447b170f4dc51c0d512cad8524758df3e4bf59c5de90",
+      "caption": "Default 12 key layout with a bookmarked Fire Dispatch call and green Station 7 backlight"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.4.1/trp-scannerpro-1.4.1-select.png",
-      "sha256": "ddbfc1136be8394fde6309d9b7f58f79c806bc64055a5631838b306f77e3db4c",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.5.4/trp-scannerpro-1.5.4-select.png",
+      "sha256": "8de6b4c7c8232096d2db8db62b88fa06fd219ffb3bfa2c006aaa56f998eded60",
       "caption": "Select Talkgroups with the Fire & EMS scan list and colored backlight outlines"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.4.1/trp-scannerpro-1.4.1-talkgroup.png",
-      "sha256": "8ecfac8aa72f25551512ab581e4a2c27aa1df36fa4b5808750765665fd771273",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.5.4/trp-scannerpro-1.5.4-talkgroup.png",
+      "sha256": "12145e5fb62af5913cd496eb233e204ca4d8220011e4ee2e4f61a618a4953238",
       "caption": "Talkgroup description, name, alert tone, flag and backlight choices"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.4.1/trp-scannerpro-1.4.1-signals.png",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.5.4/trp-scannerpro-1.5.4-signals.png",
       "sha256": "2537b0d35a215a2f1d6b540460dff16def101049af5a4a761b16168e85a8a531",
       "caption": "Signal colors, optional three-second flicker and diagnostics"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.4.1/trp-scannerpro-1.4.1-night-mode.png",
-      "sha256": "65a33eb70c79f5e2b0f843511997b4b04c58b451f3c97f15ed25a120e84ac2f8",
-      "caption": "Night mode with glowing orange keys"
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.5.4/trp-scannerpro-1.5.4-night-mode.png",
+      "sha256": "7de0cc251a3c237c0453c7a362df3c7c8f132486b480f6f3e09c80be20e85103",
+      "caption": "Default 20 key layout in Night mode with glowing orange keys"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.4.1/trp-scannerpro-1.4.1-desktop.png",
-      "sha256": "0e92c52f99e08fcf6c143bdeeb977ff1e07cd53b33703d585b65f81b0a292335",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.5.4/trp-scannerpro-1.5.4-desktop.png",
+      "sha256": "f328903e4bf95fcb80d8d6a7f811915d0fbd6605256307c8268914b32f464280",
       "caption": "Desktop Search playing a patched call for Metro PD Dispatch"
     }
   ]
