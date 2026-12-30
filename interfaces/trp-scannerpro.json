@@ -6,44 +6,44 @@
   "homepage": "https://github.com/MoonFire711/TRP-ScannerPro",
   "license": "MIT",
   "tier": "community",
-  "version": "1.6.5",
+  "version": "1.6.8",
   "api": 1,
   "access": "listen",
-  "tag": "v1.6.5",
-  "commit": "ffdf6446af475acdc0ea717dbf30a8a845b06463",
+  "tag": "v1.6.8",
+  "commit": "e3f0545214f49d849de01f9fa587527df9bd685e",
   "asset": {
-    "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5.zip",
-    "sha256": "9c065a902fa847b2fbe2bbac299fd7088bd1cd3670a29c30a7e63d1be59b74ec"
+    "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.8/trp-scannerpro-1.6.8.zip",
+    "sha256": "73e15abd2090e2bb43ac0f12cd52b5a03a59b515e47b0f83544b90c424df94d9"
   },
   "screenshots": [
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-main.png",
-      "sha256": "de4536c0fd430294d6637782f08f20e8eca81ebe93d5dfb1a7e4c94cbf55cc7e",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.8/trp-scannerpro-1.6.8-main.png",
+      "sha256": "25e38b0934463524cd3ece35b59eec1cb3a050b2797e8ee5e72f00718a5e5f73",
       "caption": "Default 12 key layout with a bookmarked Fire Dispatch call and green Station 7 backlight"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-select.png",
-      "sha256": "1db90379f18ad860ce5d4ad98bbf106217eb9df7c598ffba256c429393b98f64",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.8/trp-scannerpro-1.6.8-select.png",
+      "sha256": "d16f331cd7797310c7d48ba2c389e28cf6ea66b7f0845a3d5df4f091e4367418",
       "caption": "Select Talkgroups with separate Groups and Tags, sorting and Search Calls for Enabled"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-talkgroup.png",
-      "sha256": "84871dd501dfbfad6ed485153f825c5f33c12182053c9e86fc1e186a05a617f1",
-      "caption": "Talkgroup description, name, alert tone, flag and backlight choices"
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.8/trp-scannerpro-1.6.8-talkgroup.png",
+      "sha256": "e96efceae7f1dd940e4aad5399c53e3a4d0cd1b76119d970b1a7be4d5a625cfd",
+      "caption": "Preferred talkgroup for duplicate dispatches, alert tone, flag and backlight choices"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-signals.png",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.8/trp-scannerpro-1.6.8-signals.png",
       "sha256": "55f800cc0cac27fded26c6a23ac74ea5e9e0286b506157afc4525deab7aeb66f",
       "caption": "Reorder signals, choose backlight colors and enable diagnostics"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-night-mode.png",
-      "sha256": "937135e1e5041b03f241f43cdfd77db8acb541b9ddadc9b5d6c8ab2c9b4454d3",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.8/trp-scannerpro-1.6.8-night-mode.png",
+      "sha256": "64e46bc0fc4475d5251c8e54f205c79f92a5def7299b12058eeac9430a5455b3",
       "caption": "Default 20 key layout in Night mode with mixed key colors"
     },
     {
-      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-desktop.png",
-      "sha256": "5461cfdecc05151d2597b362d9cb59586711edb8b387c3b68cf1e039d67b7e57",
+      "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.8/trp-scannerpro-1.6.8-desktop.png",
+      "sha256": "cbdd6f3c7ac290d996fc6f3500b7719b1d3c92f8c5d95f6a3eda79595a50b376",
       "caption": "Desktop Search playing a patched call for Metro PD Dispatch"
     }
   ]
