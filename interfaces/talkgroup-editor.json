@@ -5,28 +5,28 @@
   "repository": "https://github.com/cofire719/trp-interface-talkgroup-editor",
   "license": "MIT",
   "tier": "community",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "api": 1,
   "access": "control",
-  "tag": "v0.2.0",
-  "commit": "83955c44e4ed138c125c17b1c06b401591b6dde1",
+  "tag": "v0.3.0",
+  "commit": "8b4a64ed724aee18989eb1e60320aea3c846aa38",
   "asset": {
-    "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.2.0/talkgroup-editor-0.2.0.zip",
-    "sha256": "c329b08ca9d6f0f4b6b362f16e91f56a3da56b28a4c058beae0b7b14f298ea18"
+    "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.3.0/talkgroup-editor-0.3.0.zip",
+    "sha256": "a5d0dbb60ac69eb909d551efd1b08da476089654170d7ee23815743fecd88909"
   },
   "screenshots": [
     {
-      "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.2.0/talkgroup-editor-0.2.0-talkgroups.png",
+      "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.3.0/talkgroup-editor-0.3.0-talkgroups.png",
       "sha256": "e7b68515f1fc7800cbb82a63eaa716226512d389ebdbc3f5f75d19bd138a3e85",
       "caption": "Rows are colour-coded by service, with the hex ID beside each talkgroup"
     },
     {
-      "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.2.0/talkgroup-editor-0.2.0-editing.png",
+      "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.3.0/talkgroup-editor-0.3.0-editing.png",
       "sha256": "f4c188b16e401f45249a48c0e15644278bdc945c6fb8aafb6ddb85de703768aa",
       "caption": "Edit cells inline; changes stay staged until you press Apply"
     },
     {
-      "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.2.0/talkgroup-editor-0.2.0-import.png",
+      "url": "https://github.com/cofire719/trp-interface-talkgroup-editor/releases/download/v0.3.0/talkgroup-editor-0.3.0-import.png",
       "sha256": "6700fd856a69c6dab6b9fbaa8654b31e15778bfc7a1936edcfe3f1258a52bb75",
       "caption": "Preview a CSV import before anything is changed"
     }
