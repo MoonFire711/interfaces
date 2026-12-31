@@ -123,44 +123,44 @@
       "homepage": "https://github.com/MoonFire711/TRP-ScannerPro",
       "license": "MIT",
       "tier": "community",
-      "version": "1.6.5",
+      "version": "1.7.1",
       "api": 1,
       "access": "listen",
-      "tag": "v1.6.5",
-      "commit": "ffdf6446af475acdc0ea717dbf30a8a845b06463",
+      "tag": "v1.7.1",
+      "commit": "c0443fa672a8c56ee6fd6b59aab8735a3796a86f",
       "asset": {
-        "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5.zip",
-        "sha256": "9c065a902fa847b2fbe2bbac299fd7088bd1cd3670a29c30a7e63d1be59b74ec"
+        "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.7.1/trp-scannerpro-1.7.1.zip",
+        "sha256": "fc08b72ce4d3851760eda651ff7bc6fe663e36a0b4f0875d50ebd2476f4b6cad"
       },
       "screenshots": [
         {
-          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-main.png",
-          "sha256": "de4536c0fd430294d6637782f08f20e8eca81ebe93d5dfb1a7e4c94cbf55cc7e",
+          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.7.1/trp-scannerpro-1.7.1-main.png",
+          "sha256": "ff2b41340d0f991bd9317ff844cd721d8bfad0ebe1488dc1327ef912d30a2cee",
           "caption": "Default 12 key layout with a bookmarked Fire Dispatch call and green Station 7 backlight"
         },
         {
-          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-select.png",
-          "sha256": "1db90379f18ad860ce5d4ad98bbf106217eb9df7c598ffba256c429393b98f64",
-          "caption": "Select Talkgroups with separate Groups and Tags, sorting and Search Calls for Enabled"
+          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.7.1/trp-scannerpro-1.7.1-select.png",
+          "sha256": "a1ffbc879bc7c0a19715980ba93181bfbf886cdd2c54197018136cbd45e38ce7",
+          "caption": "Select Talkgroups with separate Groups and Tags, sorting and Search Enabled Calls"
         },
         {
-          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-talkgroup.png",
-          "sha256": "84871dd501dfbfad6ed485153f825c5f33c12182053c9e86fc1e186a05a617f1",
-          "caption": "Talkgroup description, name, alert tone, flag and backlight choices"
+          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.7.1/trp-scannerpro-1.7.1-talkgroup.png",
+          "sha256": "0ff12049e6de5b4188c7a30e831dcd0476a470252edddd156c865a82317bb4b3",
+          "caption": "Preferred talkgroup for duplicate dispatches, alert tone, flag and backlight choices"
         },
         {
-          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-signals.png",
+          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.7.1/trp-scannerpro-1.7.1-signals.png",
           "sha256": "55f800cc0cac27fded26c6a23ac74ea5e9e0286b506157afc4525deab7aeb66f",
           "caption": "Reorder signals, choose backlight colors and enable diagnostics"
         },
         {
-          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-night-mode.png",
-          "sha256": "937135e1e5041b03f241f43cdfd77db8acb541b9ddadc9b5d6c8ab2c9b4454d3",
+          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.7.1/trp-scannerpro-1.7.1-night-mode.png",
+          "sha256": "2ba94977c5d01c31693461c53f509a9b11c8a92dc0e17ad15c9490de486163bb",
           "caption": "Default 20 key layout in Night mode with mixed key colors"
         },
         {
-          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.6.5/trp-scannerpro-1.6.5-desktop.png",
-          "sha256": "5461cfdecc05151d2597b362d9cb59586711edb8b387c3b68cf1e039d67b7e57",
+          "url": "https://github.com/MoonFire711/TRP-ScannerPro/releases/download/v1.7.1/trp-scannerpro-1.7.1-desktop.png",
+          "sha256": "6adf3256e6c3be64cdb7ba9fe3d2d89d410bc5ac91ce744249f2130559b43aba",
           "caption": "Desktop Search playing a patched call for Metro PD Dispatch"
         }
       ]
